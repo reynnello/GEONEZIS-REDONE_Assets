@@ -48,6 +48,7 @@ Geonezis Redone
 
 - **OS:** Windows 10 or 11, 64-bit.
 - **CPU:** Ryzen 5 7500f or similar.
+- **RAM:** 16 GB.
 - **GPU:** RTX 3060, 8GB VRAM.
 - **Storage:** 20 GB free space, NVMe SSD recommended.
 
