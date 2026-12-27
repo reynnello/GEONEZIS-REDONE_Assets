@@ -24,12 +24,13 @@ Geonezis Redone
 
 <span style="color: #2afa00;">**Platform**</span> · OGSR CoP  
 <span style="color: #2afa00;">**Developer**</span> · reynnello  
+<span style="color: #2afa00;">**Languages**</span> · Russian, English, Ukrainian  
 <span style="color: #2afa00;">**Release date**</span> · December 27, 2026
 
 **Geonezis Redone** is a port of the classic **SGM 2.0 + Geonezis Addon** combo to the modern 64-bit **OGSR CoP** engine. The port includes a reworked weapon pack, graphics, audio, UI, economy, and numerous fixes to the original. Pure AI slop.
 
 - **Weapons & animations:** Advanced Weapon Pack 1.1, 3DSS scopes and 3D shell casings, FDDA, S2WP, Gunslinger.
-- **Graphics:** Screen Space Shaders 24, Arrival anomalies, Rotten Life and Terrain Textures Redone, Dux's Innumerable Character Kit, Anomaly locations, C Consciousness Grass & Trees, and many other OGSR engine goodies.
+- **Graphics:** Screen Space Shaders 24, Atmospherics OGSR Edition, Arrival anomalies, Rotten Life and Terrain Textures Redone, Dux's Innumerable Character Kit, Anomaly locations, C Consciousness Grass & Trees, and many other OGSR engine goodies.
 - **Audio:** Audio Expansion, Radio Revamp, Spatial Audio Rework, and Dead Air ambient music.
 - **UI & balance:** compact reworked HUD, 3D PDA, HD icons, overhauled economy, balance, stashes, and quest rewards.
 
@@ -62,7 +63,7 @@ Geonezis Redone
 - **Animations:** FDDA, Gunslinger, S.T.A.L.K.E.R. 2 Heart Of Chornobyl.
 - **Icons & UI:** LAEE, Maid's Vanilla HD Icons, zoneOS, SOTA.
 - **Characters & mutants:** Dux's Innumerable Character Kit, MMC.
-- **Graphics:** Screen Space Shaders 24, Arrival, Rotten Life, Terrain Textures Redone, Anomaly.
+- **Graphics:** Screen Space Shaders 24, Atmospherics OGSR Edition, Arrival, Rotten Life, Terrain Textures Redone, Anomaly.
 - **Audio:** Audio Expansion, Radio Revamp, Spatial Audio Rework, Dead Air, Relax's Movement & Rattle Weapon Sounds.
 - *I definitely forgot someone — let me know if you spot your work*
 

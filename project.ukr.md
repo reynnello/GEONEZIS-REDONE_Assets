@@ -24,12 +24,13 @@ Geonezis Redone
 
 <span style="color: #2afa00;">**Платформа**</span> · OGSR CoP  
 <span style="color: #2afa00;">**Розробник**</span> · reynnello  
+<span style="color: #2afa00;">**Мови**</span> · російська, англійська, українська  
 <span style="color: #2afa00;">**Дата виходу**</span> · 27 грудня 2026 року
 
 **Geonezis Redone** — порт класичної зв'язки **SGM 2.0 + Geonezis Addon** на сучасному 64-бітному рушії **OGSR CoP**. Порт включає перероблений збройовий пак, графіку, звук, інтерфейс, економіку та численні правки оригіналу. Pure нейрослоп.
 
 - **Зброя та анімації:** Advanced Weapon Pack 1.1, 3DSS-приціли та 3D-гільзи, FDDA, S2WP, Gunslinger.
-- **Графіка:** Screen Space Shaders 24, аномалії Arrival, текстури Rotten Life та Terrain Textures Redone, Dux's Innumerable Character Kit, локації Anomaly, C Consciousness Grass & Trees та багато інших фішок рушія OGSR.
+- **Графіка:** Screen Space Shaders 24, Atmospherics OGSR Edition, аномалії Arrival, текстури Rotten Life та Terrain Textures Redone, Dux's Innumerable Character Kit, локації Anomaly, C Consciousness Grass & Trees та багато інших фішок рушія OGSR.
 - **Звук:** Audio Expansion, Radio Revamp, Spatial Audio Rework та ембієнт Dead Air.
 - **Інтерфейс і баланс:** компактний оновлений HUD, 3D-КПК, HD-іконки, перероблена економіка, баланс, схованки, нагороди за квести.
 
@@ -62,7 +63,7 @@ Geonezis Redone
 - **Анімації:** FDDA, Gunslinger, S.T.A.L.K.E.R. 2 Heart Of Chornobyl.
 - **Іконки та інтерфейс:** LAEE, Maid's Vanilla HD Icons, zoneOS, SOTA.
 - **Персонажі та мутанти:** Dux's Innumerable Character Kit, MMC.
-- **Графіка:** Screen Space Shaders 24, Arrival, Rotten Life, Terrain Textures Redone, Anomaly.
+- **Графіка:** Screen Space Shaders 24, Atmospherics OGSR Edition, Arrival, Rotten Life, Terrain Textures Redone, Anomaly.
 - **Звук:** Audio Expansion, Radio Revamp, Spatial Audio Rework, Dead Air, Relax's Movement & Rattle Weapon Sounds.
 - *когось точно забув — напишіть, якщо побачили свою роботу*
 
