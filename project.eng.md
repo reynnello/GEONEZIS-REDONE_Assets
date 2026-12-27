@@ -27,6 +27,8 @@ Geonezis Redone
 <span style="color: #2afa00;">**Languages**</span> · Russian, English, Ukrainian  
 <span style="color: #2afa00;">**Release date**</span> · December 27, 2026
 
+*THE MOD IS IN OPEN BETA* — *REPORT ISSUES ON OUR* [DISCORD](https://discord.gg/JMuq9E7FjK) *SERVER*
+
 **Geonezis Redone** is a port of the classic **SGM 2.0 + Geonezis Addon** combo to the modern 64-bit **OGSR CoP** engine. The port includes a reworked weapon pack, graphics, audio, UI, economy, and numerous fixes to the original. Pure AI slop.
 
 - **Weapons & animations:** Advanced Weapon Pack 1.1, 3DSS scopes and 3D shell casings, FDDA, S2WP, Gunslinger.
